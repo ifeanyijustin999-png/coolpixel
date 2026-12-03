@@ -9,6 +9,8 @@
 }
 
 body {
+    font-family: cursive;
+
     min-height: 100vh;
     min-height: 100svh;
     margin: 0;
@@ -185,11 +187,12 @@ body {
     display: flex;
     padding: 2px;
     gap: 8px;
-    
+
     border: 1.2px solid black;
     border-radius: 8px;
 
-    p{
+    p {
+        font-family: cursive;
         font-size: clamp(0.6rem, 3cqi, 0.8rem);
     }
 }
@@ -369,23 +372,24 @@ canvas {
 
 .icon {
     position: absolute;
-    right: 1%;
-    top: 18%;
+    right: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
     background-color: transparent;
     border: none;
+
+    cursor: pointer;
+}
+
+.icon span {
+    font-size: 20px
 }
 
 .icon:hover span {
     opacity: 60%;
-}
-
-
-.icon .material-symbols-outlined {
-    font-size: clamp(1rem, 4cqi, 1.4rem);
-}
-
-.color-code-dropdown .material-symbols-outlined {
-    font-size: clamp(1.2rem, 2.5cqi, 2rem);
 }
 
 
@@ -430,12 +434,6 @@ canvas {
     display: flex;
 }
 
-.image-header p {
-    margin: 0;
-    font-size: 0.9rem;
-    font-family: Segoe UI;
-}
-
 /* Image container */
 
 .image-wrapper {
@@ -462,7 +460,9 @@ canvas {
     align-items: center;
 
     p {
-        font-size: 1.1rem;
+        margin: 0;
+        font-size: 0.95rem;
+        font-family: cursive;
     }
 }
 
@@ -491,6 +491,8 @@ canvas {
     pointer-events: none;
     transform: translate(-50%, -50%);
     z-index: 2;
+
+    cursor: pointer;
 }
 
 .image-marker::after {
@@ -589,14 +591,14 @@ canvas {
     gap: 10px;
 }
 
-.image-upload.has-image + .eyedropper-display {
+.image-upload.has-image+.eyedropper-display {
     display: flex;
 }
 
 .eyedropper-color-preview {
     width: 15%;
     height: 32px;
-    border: non;
+    border: 1px solid black;
     border-radius: 8px;
     background-color: #000000;
 }
@@ -629,7 +631,12 @@ canvas {
 
     background: transparent;
     border: none;
+    
     cursor: pointer;
+}
+
+.eyedropper-copy-button:hover{
+    opacity: 60%;
 }
 
 .eyedropper-copy-button span {
