@@ -9,8 +9,6 @@
 }
 
 body {
-    font-family: cursive;
-
     min-height: 100vh;
     min-height: 100svh;
     margin: 0;
@@ -78,6 +76,7 @@ body {
     align-items: center;
 
     font-size: clamp(0.6rem, 3cqi, 0.96rem);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     letter-spacing: 1.1px;
 }
 
@@ -94,6 +93,7 @@ body {
     cursor: pointer;
 
     span {
+        font-display: block;
         transition: 0.3s ease;
     }
 }
@@ -192,14 +192,13 @@ body {
     border-radius: 8px;
 
     p {
-        font-family: cursive;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
         font-size: clamp(0.6rem, 3cqi, 0.8rem);
     }
 }
 
 
 @media (max-width: 400px) {
-
     .tool-switch-container {
         gap: 4px;
     }
@@ -241,7 +240,6 @@ body {
 }
 
 .tool-option {
-
     z-index: 1;
 
     height: 30px;
@@ -363,7 +361,7 @@ canvas {
 
 .color-picker-code {
     font-family: monospace;
-    font-size: clamp(0.6rem, 2.5vw, 0.9rem);
+    font-size: clamp(0.7rem, 2.5vw, 0.9rem);
     letter-spacing: clamp(0.2px, 0.5vw, 2.4px);
     white-space: nowrap;
     margin: 0;
@@ -421,15 +419,6 @@ canvas {
     gap: 10px;
 }
 
-/* Image header */
-
-.image-header {
-    display: none;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-}
-
 .image-upload.has-image .image-header {
     display: flex;
 }
@@ -455,14 +444,14 @@ canvas {
 
 .image-header {
     width: 100%;
-    display: flex;
+    display: none;
     justify-content: space-between;
     align-items: center;
 
     p {
         margin: 0;
         font-size: 0.95rem;
-        font-family: cursive;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
     }
 }
 
@@ -535,6 +524,7 @@ canvas {
     color: white;
 
     font-size: clamp(0.6rem, 3cqi, 0.8rem);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     cursor: pointer;
 
     transition: background-color 0.2s ease;
@@ -617,7 +607,7 @@ canvas {
 .eyedropper-code {
     margin: 0;
     font-family: monospace;
-    font-size: clamp(0.6rem, 2.5vw, 0.9rem);
+    font-size: clamp(0.7rem, 2.5vw, 0.9rem);
     letter-spacing: clamp(0.2px, 0.5vw, 2.4px);
 }
 
