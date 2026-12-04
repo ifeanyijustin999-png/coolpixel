@@ -374,6 +374,8 @@ removeImageButton.addEventListener("click", () => {
     imageInput.value = "";
     URL.revokeObjectURL(imageURL);
     imageURL = null;
+
+    imageMarker.style.display = "none";
 });
 
 imageCanvas.addEventListener("pointerdown", event => {
